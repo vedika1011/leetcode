@@ -11,12 +11,10 @@ public class Solution extends VersionControl {
             //check mid and left part;
             right=mid;
         }
-        else if(isBadVersion(mid)==false){
+        else {
             left=mid+1;
         }
-        else{
-            left=right;
-        }
+        
        } 
        return left;
     }
